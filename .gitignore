@@ -1,0 +1,17 @@
+# Credentials & local config
+credentials.env
+.env
+
+# Runtime state & logs
+lastwatch
+upload.log
+*.log
+
+# Upload folders & documents
+upload/
+upload-bak/
+*.pdf
+
+# Synology DSM & macOS metadata
+@eaDir/
+.DS_Store

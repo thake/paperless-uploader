@@ -1,0 +1,13 @@
+[Unit]
+Description=Upload to paperless script
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/volume1/Documents/paperless/monitorUpload.sh
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
